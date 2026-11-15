@@ -36,17 +36,3 @@ copyOnClick.onclick = () => {
     copyTextToClipboard(copyOnClick, "me" + "@" + "jfg.name");
 };
 </script>
-
-### Other platforms
-
-For the benefit of identify verification, this is [my 𝕏](https://x.com/joefg_).
-It's currently inactive as the algorithm is pretty much unusable and serious
-people stopped using it a good while ago.
-
-I have a [LinkedIn](https://linkedin.com/joseph-fg), but that is only for people
-who I know in person. I almost never use it either, because the serious
-discussion is elsewhere.
-
-The real good stuff is in
-[groupchats](https://sriramk.com/group-chats-rule-the-world). If we're mutuals,
-say hi!
