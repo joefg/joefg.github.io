@@ -10,7 +10,7 @@ menu:
 
 <section class="notice">
 
-**Last update: 02/11/26**
+**Last update: 10/12/26**
 
 This is a [colophon](https://en.wikipedia.org/wiki/Colophon_(publishing)),
 which describes aspects of this website, including its preparation,
@@ -22,7 +22,34 @@ its authorship, and its present status.
 
 All content on this blog is authored by me and me alone.
 
-Contact details available [here](/contact).
+#### Contact
+
+<div align="center">
+    <button style="display: none" id="copy-on-click">
+    Click to copy my E-Mail address to your clipboard</button>
+</div>
+
+<script>
+const copyTextToClipboard = (element, text) => {
+    navigator.clipboard.writeText(text).then(
+        (success) => {
+            element.innerText = "Copied to clipboard!";
+        },
+        (fail) => {
+            element.innerText = "Clipboard copy failed.";
+        },
+  );
+}
+
+const copyOnClick = document.getElementById("copy-on-click");
+copyOnClick.style.display = null;
+copyOnClick.onclick = () => {
+    copyTextToClipboard(copyOnClick, "me" + "@" + "jfg.name");
+};
+</script>
+
+Please make sure there's a subject message, and I take a few days
+to answer messages.
 
 ### Content
 
@@ -42,11 +69,19 @@ and [Simple.css](https://simplecss.org/), source code available
 [here](https://github.com/joefg/joefg.github.io). It is hosted on [GitHub
 Pages](https://docs.github.com/en/pages) and is deployed on push to `main`.
 
-This website has no analytics and does not track the user. This site does not
-require a login and does not collect personal information.
+### Privacy
+
+This website has no analytics and does not track the user. This site
+does not read or set cookies or any other tracking mechanism.
+
+This site does not require a login and does not collect personal information.
+
+### AI
 
 This website was not built or any articles written using any AI technology, and
 never will be.
+
+### Carbon footprint
 
 This website [uses less than 0.01g of CO2 per
 visit](https://www.websitecarbon.com/website/jfg-name/).
