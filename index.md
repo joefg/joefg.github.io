@@ -2,6 +2,6 @@
 layout: layouts/home.njk
 menu:
   visible: true
-  title: 📝 Home
+  title: 🏠 Home
   order: 0
 ---
