@@ -1,12 +1,13 @@
 # joefg.github.io (jfg.name)
 
-A developer blog.
+A developer site.
 
 ## Use
 
 Requires [Deno](https://deno.com). Make sure that is installed.
 A justfile is provided for your convenience. Run `just` to see
-what it can do.
+what it can do. `just serve` and `just serve` are for standing
+up a local copy.
 
 ## Deploy
 
