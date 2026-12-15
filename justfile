@@ -24,6 +24,10 @@ build:
 serve:
     deno task serve
 
+# Serves site in dev context
+dev:
+    deno task serve
+
 # Builds container
 [group('container')]
 container:
